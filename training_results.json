@@ -1,0 +1,57 @@
+{
+  "parameters": {
+    "hidden_layer_sizes": [
+      256,
+      128
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.001,
+    "batch_size": 256,
+    "learning_rate_init": 0.001,
+    "random_state": 42,
+    "shuffle": true
+  },
+  "architecture": [
+    377,
+    256,
+    128,
+    640
+  ],
+  "best_epoch": 27,
+  "selection_epochs": 37,
+  "validation_macro_f1": 0.7220319775537021,
+  "inner_train_rows": 128712,
+  "validation_rows": 22714,
+  "train_rows": 151426,
+  "test_rows": 37856,
+  "classes": 640,
+  "test": {
+    "rows": 37856,
+    "accuracy": 0.8378856720202874,
+    "macro_f1": 0.7763505614025161,
+    "weighted_f1": 0.8393399489436809,
+    "correct": 31719
+  },
+  "previous_test": {
+    "rows": 12500,
+    "accuracy": 0.86144,
+    "macro_f1": 0.794947494973247,
+    "weighted_f1": 0.8597828917128533,
+    "correct": 10768
+  },
+  "new_test": {
+    "rows": 25356,
+    "accuracy": 0.8262738602303202,
+    "macro_f1": 0.7627407989868128,
+    "weighted_f1": 0.8288210094508077,
+    "correct": 20951
+  },
+  "train_accuracy": 0.8524031540158229,
+  "selection_seconds": 133.22944131700024,
+  "fit_seconds": 119.13401079700088,
+  "total_seconds": 258.69258119500046,
+  "data_sha256": "78143ef8fcf876a007ff663ae93749b188af663606a7240ae069caf372304582",
+  "sklearn_version": "1.8.0",
+  "method": "Same fixed group-separated validation for both architectures; select epochs by macro-F1 over640 classes, max100 epochs patience10 min_delta0.0001; refit fresh model on full training portion; evaluate fixed test once. Binary0/1 features."
+}
